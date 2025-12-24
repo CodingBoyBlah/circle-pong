@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://bx4cb5sp3o2i7"
+path="res://.godot/imported/Moody loop.mp3-7cf56458f88ccefcf5fc476af77cd082.mp3str"
+
+[deps]
+
+source_file="res://Assets/Moody loop.mp3"
+dest_files=["res://.godot/imported/Moody loop.mp3-7cf56458f88ccefcf5fc476af77cd082.mp3str"]
+
+[params]
+
+loop=true
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

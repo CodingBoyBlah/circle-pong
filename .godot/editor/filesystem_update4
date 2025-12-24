@@ -1,0 +1,6 @@
+res://default_env.tres
+res://Splash Screen/SplashScreen.tscn
+res://Game/Game.tscn
+res://Paddle/Paddle.tscn
+res://Ball/Ball.tscn
+res://Ball/Ball.gd

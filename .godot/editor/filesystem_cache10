@@ -1,0 +1,46 @@
+ea4bc82a6ad023ab7ee23ee620429895
+::res://::1751695016
+default_env.tres::Environment::4959705356192394227::1751693891::0::1::::<><><>0<>0<><>::
+export_presets.cfg::TextFile/TextFile::-1::1668159470::0::1::::<><><>0<>0<><>::
+Icon2.png::CompressedTexture2D/CompressedTexture2D::8541559934422098185::1667634799::1751692077::1::::<><><>0<>0<>e60919033a0c74e692fc10279e64b2a2<>res://.godot/imported/Icon2.png-8411f6408821a946dc6f30a533a49a75.ctex::
+icon.png::CompressedTexture2D/CompressedTexture2D::1194554788698141280::1664700346::1751692077::1::::<><><>0<>0<>e15dc81e0121f243b2b78aad87b2d083<>res://.godot/imported/icon.png-487276ed1e3a0c39cad0279d744ee560.ctex::
+::res://Assets/::1751692700
+Ball2.jpg::CompressedTexture2D/CompressedTexture2D::2663517772632366831::1665474575::1751692078::1::::<><><>0<>0<>fc79f019402c6a79aa2cc81559751a0a<>res://.godot/imported/Ball2.jpg-b509021bd6bb8b06caee9fe0c6681aba.ctex::
+Ball2.png::CompressedTexture2D/CompressedTexture2D::3407527410088518116::1665475016::1751692078::1::::<><><>0<>0<>840621b79e6baed9bb55bdd22bcaad53<>res://.godot/imported/Ball2.png-36d9a237d5e063738c1ec00866ecbdf8.ctex::
+DottedCircle-removebg-preview.png::CompressedTexture2D/CompressedTexture2D::8098816285636375740::1668089553::1751692078::1::::<><><>0<>0<>0a17dc6fceb18f03d513fb1180d4e03c<>res://.godot/imported/DottedCircle-removebg-preview.png-f247072121472871bf697f69d7bd025d.ctex::
+DottedCircle.jpg::CompressedTexture2D/CompressedTexture2D::2397370827597141290::1668089484::1751692077::1::::<><><>0<>0<>2572cfba0ca7220383c3ca2b7800a932<>res://.godot/imported/DottedCircle.jpg-7eeac164addaded5075c3ddfdf9733e7.ctex::
+exit_button.png::CompressedTexture2D/CompressedTexture2D::7141770382438286415::1668097916::1751692078::1::::<><><>0<>0<>af56fcd18a174ad918910cc2cae1bf83<>res://.godot/imported/exit_button.png-013be487ebf049cb6160085df918e48d.ctex::
+hit.mp3::AudioStreamMP3/AudioStreamMP3::7889638808988375903::1665477223::1751692077::1::::<><><>0<>0<>8b70bfae645bba63158fb5ef832b5272<>res://.godot/imported/hit.mp3-ac6f8f5665dab651006a64cb3badfc06.mp3str::
+Moody loop.mp3::AudioStreamMP3/AudioStreamMP3::4060755866241531564::1665816726::1751692077::1::::<><><>0<>0<>f2494fac06e4209c525778737a39d37b<>res://.godot/imported/Moody loop.mp3-7cf56458f88ccefcf5fc476af77cd082.mp3str::
+Moody loop.wav::AudioStreamWAV/AudioStreamWAV::6921911169368629341::1665814828::1751692078::1::::<><><>0<>0<>a06d64d5a06def33bc92228aa23d168e<>res://.godot/imported/Moody loop.wav-acb62f6e8c3364304ff695719a4eb325.sample::
+mute2.png::CompressedTexture2D/CompressedTexture2D::2579016721473272525::1665819464::1751692078::1::::<><><>0<>0<>cc78a62ecbd82a753ef2ea79733d3535<>res://.godot/imported/mute2.png-116ead91ad938fce4ee8f11a8ab13216.ctex::
+mute.png::CompressedTexture2D/CompressedTexture2D::1101034352764573630::1665819383::1751692078::1::::<><><>0<>0<>81aaca98752d1196d9a8ad534a55d667<>res://.godot/imported/mute.png-fc4d04c1528c0aea0a991c772a031523.ctex::
+Mute_Button.png::CompressedTexture2D/CompressedTexture2D::6037819677421428445::1668100301::1751692078::1::::<><><>0<>0<>9c26fa8156e0e93f1411ca36689d3859<>res://.godot/imported/Mute_Button.png-c665e664b461d0ec4a95827b19e9167c.ctex::
+Paddle.png::CompressedTexture2D/CompressedTexture2D::6622455971383911813::1664702843::1751692078::1::::<><><>0<>0<>853269af4c99b586c7eb02034fb87f9b<>res://.godot/imported/Paddle.png-6927743cafbeba94f46f1c5e597122c4.ctex::
+play-button-4210 (1).png::CompressedTexture2D/CompressedTexture2D::5791795674464377457::1665812712::1751692077::1::::<><><>0<>0<>a98f178f08370da7059f429be66aa969<>res://.godot/imported/play-button-4210 (1).png-ece5a1974d428d467709e445850f98ea.ctex::
+play-button-4210.png::CompressedTexture2D/CompressedTexture2D::5363687949646114692::1665817570::1751692077::1::::<><><>0<>0<>dabf3fa66d6ffb086734bec8656e72dc<>res://.godot/imported/play-button-4210.png-f2d2a90c16a1d94fe9ecaaaab69e6b1a.ctex::
+Play.png::CompressedTexture2D/CompressedTexture2D::7454070465627994825::1665812651::1751692077::1::::<><><>0<>0<>9a56a6c30729d833d4940b46c7c8b3c4<>res://.godot/imported/Play.png-68655d41dc193bc15460d889e7bcb78e.ctex::
+PngItem_2022960.png::CompressedTexture2D/CompressedTexture2D::5052470488166452183::1668090040::1751692077::1::::<><><>0<>0<>073733fbffe1897e015ee60542d4904c<>res://.godot/imported/PngItem_2022960.png-1a40b34d0a23ef4d99ead7e8ff8449c5.ctex::
+Settings.png::CompressedTexture2D/CompressedTexture2D::8094826124239355577::1674565661::1751692077::1::::<><><>0<>0<>bf768f72ef5a6d501be2814d95107b1d<>res://.godot/imported/Settings.png-b22f139da62173be50aef314b6a9e91b.ctex::
+TITLE.png::CompressedTexture2D/CompressedTexture2D::4978021051291110572::1665813483::1751692077::1::::<><><>0<>0<>14cd6c9c998e2b40a2a47240a8785db5<>res://.godot/imported/TITLE.png-a18717a2f83d382faecc1512394f73b4.ctex::
+unmute2.png::CompressedTexture2D/CompressedTexture2D::1431333937919762502::1665819477::1751692077::1::::<><><>0<>0<>cf56be5dde92fdfb02d58e8f9182710b<>res://.godot/imported/unmute2.png-985eba2b3bb36ee1ffa2de321e716bea.ctex::
+unmute.png::CompressedTexture2D/CompressedTexture2D::3414072074534150054::1665819333::1751692077::1::::<><><>0<>0<>24f6f4f5220e6187c746451bcae21825<>res://.godot/imported/unmute.png-e4837309c2074619b3e12a2d3544411d.ctex::
+Unmute_Button.png::CompressedTexture2D/CompressedTexture2D::1332592500451973466::1668100246::1751692077::1::::<><><>0<>0<>7e27b13bb9a8f57225c00ede448c0fe2<>res://.godot/imported/Unmute_Button.png-2a97fcd34f05889d4d5eb5ea5d081a31.ctex::
+::res://Assets/vcr_osd_mono/::1751692077
+VCR_OSD_MONO_1.001.ttf::FontFile/FontFile::1670328856526430770::1427836911::1751692077::1::::<><><>0<>0<>1d9a3ed9cee3c16a2d2f9e01f9d53278<>res://.godot/imported/VCR_OSD_MONO_1.001.ttf-315305e9a645b618427944ddafdecbcb.fontdata::
+::res://Ball/::1751693891
+Ball.gd::GDScript::4633280586548199391::1751693891::0::1::::<>CharacterBody2D<><>0<>0<><>::
+Ball.tscn::PackedScene::7831717767830528208::1751693883::0::1::::<><><>0<>0<><>::uid://bosvqji275y25::::res://Assets/Ball2.png<>uid://b7anppg8d2f2n::::res://Ball/Ball.gd
+::res://Game/::1751693891
+Area2D.gd::GDScript/GDScript::584110374456962303::1751692034::0::1::::<>Area2D<><>0<>0<><>::
+Game.gd::GDScript/GDScript::7262469208973216439::1751692034::0::1::::<>Node2D<><>0<>0<><>::
+Game.tscn::PackedScene::8642537272703629991::1751693891::0::1::::<><><>0<>0<><>::uid://djt0ioaeccb2g::::res://Ball/Ball.tscn<>uid://banwokf6yplea::::res://Paddle/Paddle.tscn<>uid://ik7hhxgoyxs6::::res://Game/Area2D.gd<>uid://dbp82ow6ulcbv::::res://Game/Game.gd<>uid://dkn2g0pt4abdf::::res://Assets/hit.mp3<>uid://bx4cb5sp3o2i7::::res://Assets/Moody loop.mp3<>uid://s8rur8j73isw::::res://Assets/Unmute_Button.png<>uid://csa1ajgqyr1or::::res://Assets/Mute_Button.png<>uid://dnnek6brgrky3::::res://Assets/DottedCircle-removebg-preview.png<>uid://cd8pplc4nqsex::::res://Assets/PngItem_2022960.png<>uid://c80r6dqifi8yl::::res://Assets/exit_button.png<>uid://d07dcrqarcol0::::res://Game/Score.gd<>uid://x2ecpq5ciura::::res://Assets/vcr_osd_mono/VCR_OSD_MONO_1.001.ttf
+Icon.tscn::PackedScene/PackedScene::-1::1751692034::0::1::::<><><>0<>0<><>::res://Ball/Ball.tscn<>res://Paddle/Paddle.tscn
+Score.gd::GDScript/GDScript::8980229870362770791::1751692034::0::1::::<>Label<><>0<>0<><>::
+::res://Paddle/::1751693883
+Paddle.gd::GDScript/GDScript::556491145268884138::1751693272::0::1::::<>CharacterBody2D<><>0<>0<><>::
+Paddle.tscn::PackedScene::2414618903850105036::1751693883::0::1::::<><><>0<>0<><>::uid://c1l74860uit38::::res://Assets/Paddle.png<>uid://h6tlfaeysnv3::::res://Paddle/Paddle.gd
+::res://Splash Screen/::1751693883
+SplashScreen.gd::GDScript/GDScript::4799849428743618592::1751692034::0::1::::<>Node2D<><>0<>0<><>::
+SplashScreen.tscn::PackedScene::4182443220621330846::1751693883::0::1::::<><><>0<>0<><>::uid://ciohflmiqoglg::::res://Assets/play-button-4210.png<>uid://canc23tc3ht4c::::res://Splash Screen/SplashScreen.gd<>uid://cc6njragygime::::res://Assets/TITLE.png<>uid://bx4cb5sp3o2i7::::res://Assets/Moody loop.mp3<>uid://dc1kk4b0jyp6h::::res://Splash Screen/Title.gd
+Title.gd::GDScript/GDScript::7353940113698468625::1751692034::0::1::::<>Sprite2D<><>0<>0<><>::
